@@ -1,5 +1,7 @@
 # Schema
 
+## `users`
+
 | column name       | data type | details                   |
 |-------------------|-----------|---------------------------|
 | `id`              | integer   | not null, primary key     |
@@ -16,3 +18,14 @@
 + `has_many comments`
 + `has_many followers`
 + `has_many followings`
+
+## `pins`
+
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| `id`          | integer   | not null, primary key          |
+| `title`       | string    | not null                       |
+| `description` | string    |                                |
+| `user_id`     | integer   | not null, indexed, foreign key |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       |
