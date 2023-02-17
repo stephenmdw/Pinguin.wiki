@@ -47,3 +47,19 @@
 + index on `user_id`
 + `has_many pins`
 + `belongs_to user`
+
+## `comments`
+
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `body`       | string    | not null                       |
+| `author_id`  | integer   | not null, indexed, foreign key |
+| `pin_id`     | integer   | not null, indexed, foreign key |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
+
++ index on `author_id` which references users
++ index on `pin_id` which references users
++ `belongs_to commenter`
++ `belongs_to pin`
