@@ -63,3 +63,17 @@
 + index on `pin_id` which references users
 + `belongs_to commenter`
 + `belongs_to pin`
+
+## `follows`
+
+| column name    | data type | details                        |
+|----------------|-----------|--------------------------------|
+| `id`           | integer   | not null, primary key          |
+| `follower_id`  | integer   | not null, indexed, foreign key |
+| `following_id` | integer   | not null, indexed, foreign key |
+| `created_at`   | datetime  | not null                       |
+| `updated_at`   | datetime  | not null                       |
+
++ index on `follower_id`
++ index on `following_id`
++ `belongs_to user`
