@@ -1,4 +1,4 @@
-[Pinterest](pinterest.com)
+[Pinterest](home)
 
 + [Feature List](feature-list)
 + [Schema](schema)
