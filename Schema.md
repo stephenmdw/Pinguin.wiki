@@ -34,3 +34,16 @@
 + `belongs_to user`
 
 ## `boards`
+
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| `id`          | integer   | not null, primary key          |
+| `title`       | string    | not null                       |
+| `description` | string    |                                |
+| `user_id`     | integer   | not null, indexed, foreign key |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       |
+
++ index on `user_id`
++ `has_many pins`
++ `belongs_to user`
