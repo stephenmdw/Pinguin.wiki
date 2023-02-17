@@ -29,3 +29,8 @@
 | `user_id`     | integer   | not null, indexed, foreign key |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
+
++ index on `user_id`
++ `belongs_to user`
+
+## `boards`
