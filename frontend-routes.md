@@ -35,6 +35,12 @@ hi
 ### `/pins/new`
 + `NewPinForm`
 
+### `/pins/:pinId`
++ `ShowPin
+
+### `/pins/:pinId/edit
++ `EditPinForm`
+
 
 
 
