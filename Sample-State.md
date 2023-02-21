@@ -59,7 +59,7 @@
         boardsId: [],
         followers: [],
         followings: [1, 2],
-        comment_id: [1]
+        comment_id: []
       }
     },
     boards: {
@@ -86,8 +86,7 @@
            id: 1, 
            body: 'this painting sucks',
            author_id: 1,
-           pin_id: 2,
-           secret: false
+           pin_id: 2
         }
     },
     follows: {
