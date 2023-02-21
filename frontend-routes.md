@@ -38,7 +38,7 @@ hi
 ### `/pins/:pinId`
 + `ShowPin
 
-### `/pins/:pinId/edit
+### `/pins/:pinId/edit`
 + `EditPinForm`
 
 
