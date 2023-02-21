@@ -1,36 +1,34 @@
-hello there
-
-## HMTL
+### HMTL
 + `GET /` - `StaticPagesController#FrontendIndex`
 
-## `users`
+### `users`
 
 + `GET api/users/:id` - user show page
 + `POST /api/users` - create new user
 + `PATCH /api/users/:id` - edit user
 
-## `session`
+### `session`
 + `POST /api/session` - log in
 + `DELETE /api/session` - log out
 
-## `boards`
+### `boards`
 + `GET /api/boards/:id` - show board 
 + `POST /api/boards` - create board
 + `PATCH /api/boards/:id` - update board
 + `DELETE /api/boards/:id` - delete board
 
-## `pins`
+### `pins`
 + `GET /api/pins/:id` - show pin
 + `GET /api/pins` - pin index (discover page)
 + `POST /api/pins` - create pin
 + `PATCH /api/pins/:id` - update/edit pin
 + `DELETE /api/pins/:id` - delete pin
 
-## `comments`
+### `comments`
 + `POST /api/comments` - create comment
 + `PATCH /api/comments/:id` - update comment
 + `DELETE /api/comments/:id` - delete comment
 
-## `follows`
+### `follows`
 + `POST /api/users/:user_id/follows` - follow user
 + `DELETE /api/follow/:user_id` - unfollow user
