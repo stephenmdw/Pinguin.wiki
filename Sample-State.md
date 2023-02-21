@@ -5,8 +5,8 @@
       1: {
         id: 1,
         board_id: 1,
-        title: 'A cool picture'
-        description: "this picture is sick",
+        title: 'A cool picture',
+        description: "I think this picture is sick",
         alt_text: '',
         image_url: "image.com",
         user_id: 1,
@@ -14,9 +14,9 @@
       2: {
         id: 2,
         board_id: 2,
-        title: 'My new painting'
+        title: 'My new painting',
         description: "I spent way too long on this portrait",
-        alt_text: 'this painting is hot',
+        alt_text: 'My new painting',
         image_url: "paintings.com",
         user_id: 3,
       },
