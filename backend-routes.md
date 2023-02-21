@@ -21,6 +21,7 @@ hello there
 
 ## `pins`
 + `GET /api/pins/:id` - show pin
++ `GET /api/pins` - pin index (discover page)
 + `POST /api/pins` - create pin
 + `PATCH /api/pins/:id` - update/edit pin
 + `DELETE /api/pins/:id` - delete pin
@@ -29,3 +30,7 @@ hello there
 + `POST /api/comments` - create comment
 + `PATCH /api/comments/:id` - update comment
 + `DELETE /api/comments/:id` - delete comment
+
+## `follows`
++ `POST /api/users/:user_id/follows` - follow user
++ `DELETE /api/follow/:user_id` - unfollow user
