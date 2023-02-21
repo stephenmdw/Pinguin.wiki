@@ -29,6 +29,14 @@ hi
 ### `/boards/:boardId`
 + `ShowBoard`
 
+### `/boards/:boardId/edit`
++ `EditBoardForm`
+
+### `/pins/new`
++ `NewPinForm`
+
+
+
 
 
 
