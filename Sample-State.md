@@ -9,8 +9,7 @@
         description: "this picture is sick",
         alt_text: '',
         image_url: "image.com",
-        user_id: 1,
-        comment_id: []
+        user_id: 1
       },
       2: {
         id: 2,
@@ -19,8 +18,7 @@
         description: "I spent way too long on this portrait",
         alt_text: 'this painting is hot',
         image_url: "paintings.com",
-        user_id: 3,
-        comment_id: [1]
+        user_id: 3
       },
       3: {
         id: 3,
@@ -29,8 +27,7 @@
         description: "This is a cool wallpaper",
         alt_text: 'wallpaper',
         image_url: "wallpaper.com",
-        user_id: 2,
-        comment_id: [1]
+        user_id: 2
       },
     },
     users: {
@@ -40,8 +37,7 @@
         pinsId: [1],
         boardsId: [3],
         followers: [2, 3],
-        followings: [2],
-        comment_id: [1]
+        followings: [2]
       },
       2: {
         id: 2,
@@ -49,8 +45,7 @@
         pinsId: [3],
         boardsId: [1],
         followers: [1, 3],
-        followings: [1],
-        comment_id: []
+        followings: [1]
       },
       3: {
         id: 3,
@@ -58,8 +53,7 @@
         pinsId: [2],
         boardsId: [],
         followers: [],
-        followings: [1, 2],
-        comment_id: []
+        followings: [1, 2]
       }
     },
     boards: {
