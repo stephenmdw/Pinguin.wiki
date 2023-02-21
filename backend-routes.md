@@ -1,5 +1,8 @@
 hello there
 
+## HMTL
++ `GET /` - `StaticPagesController#FrontendIndex`
+
 ## `users`
 
 + `GET api/users/:id` - user show page
