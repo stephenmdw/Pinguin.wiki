@@ -5,7 +5,7 @@
       1: {
         id: 1,
         board_id: 1,
-        title: 'A cool picture'
+        title: 'A cool picture',
         description: "this picture is sick",
         alt_text: '',
         image_url: "image.com",
