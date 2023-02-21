@@ -1,39 +1,72 @@
-```js
+``` js
 {
   entities: {
-    chirps: {
+    pins: {
       1: {
         id: 1,
-        body: "bluebirds like blueberries",
-        authorId: 11,
+        board_id: 1,
+        title: 'A cool picture'
+        description: "this picture is sick",
+        alt_text: '',
+        image_url: "image.com",
+        user_id: 1,
       },
       2: {
         id: 2,
-        body: "bluebirds also like blue potatoes",
-        authorId: 25,
+        board_id: 2,
+        title: 'My new painting'
+        description: "I spent way too long on this portrait",
+        alt_text: 'this painting is hot',
+        image_url: "paintings.com",
+        user_id: 3,
       },
       3: {
         id: 3,
-        body: "bluebirds are more like fruit",
-        authorId: 11,
-      }
+        board_id: 3,
+        title: 'Generic wallpaper',
+        description: "This is a cool wallpaper",
+        alt_text: 'wallpaper',
+        image_url: "wallpaper.com",
+        user_id: 2,
+      },
     },
     users: {
-      11: {
-        id: 11,
-        username: "blue_macaw",       
+      1: {
+        id: 1,
+        username: "The_photographer"
       },
-      25: {
-        id: 25,
-        username: "blue_toucan",
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+      2: {
+        id: 2,
+        username: "wallpaperbot"
+      },
+      3: {
+        id: 3,
+        username: "acrylicgod"
       }
     },
-    likes: {
+    boards: {
         1: {
            id: 1, 
-           userId: 2,
-           chirpId: 1
+           title: 2,
+           user_id: 1,
+           description: ,
+           secret: false
+        }
+    },
+    comments: {
+        1: {
+           id: 1, 
+           body: 'this painting sucks',
+           author_id: 1,
+           pin_id: 2,
+           secret: false
+        }
+    },
+    follows: {
+        1: {
+           id: 1, 
+           follower_id: 2,
+           following_id: 1,
         }
     }
   },
@@ -43,8 +76,10 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    pinForm: ["Title cannot be blank"],
+    boardForm: ["Title cannot be blank"],
+    commentForm: ["Body cannot be blank"]
   },
-  session: { currentUserId: 25 }
+  session: { currentUserId: 2 }
 }
 ```
