@@ -30,5 +30,5 @@
 + `DELETE /api/comments/:id` - delete comment
 
 ### `follows`
-+ `POST /api/users/:user_id/follows` - follow user
-+ `DELETE /api/follow/:user_id` - unfollow user
++ `POST /api/follows` - follow user
++ `DELETE /api/follow/:id` - unfollow user
