@@ -14,7 +14,7 @@
       2: {
         id: 2,
         boardId: 2,
-        title: 'My new painting'
+        title: 'My new painting',
         description: "I spent way too long on this portrait",
         altText: 'this painting is hot',
         imageUrl: "paintings.com",
