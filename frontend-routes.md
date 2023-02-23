@@ -19,7 +19,7 @@ hi
 + `discover page`/`pinIndex`
 
 ### `/users/:userId`
-+ `profile page`
++ `ProfilePage`
 + `BoardsIndex`
 + `PinsIndex`
 
