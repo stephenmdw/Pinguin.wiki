@@ -4,30 +4,30 @@
     pins: {
       1: {
         id: 1,
-        board_id: 1,
+        boardId: 1,
         title: 'A cool picture',
         description: "this picture is sick",
-        alt_text: '',
-        image_url: "image.com",
-        user_id: 1
+        altText: '',
+        imageUrl: "image.com",
+        userId: 1
       },
       2: {
         id: 2,
-        board_id: 2,
+        boardId: 2,
         title: 'My new painting'
         description: "I spent way too long on this portrait",
-        alt_text: 'this painting is hot',
-        image_url: "paintings.com",
-        user_id: 3
+        altText: 'this painting is hot',
+        imageUrl: "paintings.com",
+        userId: 3
       },
       3: {
         id: 3,
-        board_id: 3,
+        boardId: 3,
         title: 'Generic wallpaper',
         description: "This is a cool wallpaper",
-        alt_text: 'wallpaper',
-        image_url: "wallpaper.com",
-        user_id: 2
+        altText: 'wallpaper',
+        imageUrl: "wallpaper.com",
+        userId: 2
       },
     },
     users: {
@@ -60,7 +60,7 @@
         1: {
            id: 1, 
            title: 2,
-           user_id: 3,
+           userId: 3,
            description: 'paintings',
            secret: false,
            pinsId: [2]
@@ -68,7 +68,7 @@
         2: {
             id: 1, 
             title: 2,
-            user_id: 3,
+            userId: 3,
             description: 'cool photos',
             secret: false,
             pinsId: [1, 3]
@@ -79,30 +79,30 @@
         1: {
            id: 1, 
            body: 'this painting sucks',
-           author_id: 1,
-           pin_id: 2
+           authorId: 1,
+           pinId: 2
         }
     },
     follows: {
         1: {
            id: 1, 
-           follower_id: 2,
-           following_id: 1
+           followerId: 2,
+           followingId: 1
         },
         2: {
             id: 2,
-            follower_id: 3,
-            following_id: 1
+            followerId: 3,
+            followingId: 1
         },
         3: {
             id: 3, 
-            follower_id: 1,
-            following_id: 2
+            followerId: 1,
+            followingId: 2
          },
         4: {
             id: 4, 
-            follower_id: 3,
-            following_id: 2
+            followerId: 3,
+            followingId: 2
          },
     }
   },
