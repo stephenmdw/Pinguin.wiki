@@ -1,6 +1,6 @@
 [Pintrigue](home)
 
-Welcome to Pintrigue!
+Welcome to Pinguin!
 
 + [Feature List](feature-list)
 + [Schema](schema)
